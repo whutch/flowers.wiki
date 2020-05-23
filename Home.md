@@ -1,1 +1,1 @@
-Welcome to the flowers wiki!
+[Changelog](https://github.com/whutch/flowers/wiki/Changelog)
